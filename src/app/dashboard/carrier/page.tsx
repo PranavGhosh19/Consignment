@@ -31,10 +31,10 @@ const VerificationStatus = ({ userData }: { userData: DocumentData | null }) => 
     const status = userData?.verificationStatus;
     if (status === 'pending') {
         return (
-            <Card className="bg-yellow-50 dark:bg-card border-yellow-400 dark:border-yellow-600">
+            <Card className="bg-amber-50 dark:bg-amber-50 border-amber-500 text-amber-950">
                 <CardHeader>
-                    <CardTitle className="flex items-center gap-3"><ShieldAlert className="text-yellow-600"/>Verification Pending</CardTitle>
-                    <CardDescription className="dark:text-yellow-500">
+                    <CardTitle className="flex items-center gap-3 text-amber-950"><ShieldAlert className="text-amber-700"/>Verification Pending</CardTitle>
+                    <CardDescription className="text-amber-900 font-medium">
                         Your business details are currently under review. You will be notified once the verification is complete. You cannot bid on shipments until your account is approved.
                     </CardDescription>
                 </CardHeader>
@@ -43,10 +43,10 @@ const VerificationStatus = ({ userData }: { userData: DocumentData | null }) => 
     }
     if (status === 'rejected') {
          return (
-            <Card className="bg-red-50 dark:bg-card border-red-400 dark:border-red-600">
+            <Card className="bg-red-50 dark:bg-red-50 border-red-500 text-red-950">
                 <CardHeader>
-                    <CardTitle className="flex items-center gap-3"><ShieldAlert className="text-red-600"/>Verification Denied</CardTitle>
-                    <CardDescription className="dark:text-red-500">
+                    <CardTitle className="flex items-center gap-3 text-red-950"><ShieldAlert className="text-red-700"/>Verification Denied</CardTitle>
+                    <CardDescription className="text-red-900 font-medium">
                        Your verification request was not approved. Please review your details in Settings and contact support if you believe this is an error.
                     </CardDescription>
                 </CardHeader>

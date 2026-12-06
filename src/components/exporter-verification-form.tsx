@@ -43,12 +43,12 @@ const FileInput = ({ id, onFileChange, disabled, file, currentFileUrl }: { id: s
             onChange={onFileChange} 
             disabled={disabled} 
             accept=".pdf,.jpg,.jpeg,.png"
-            className="text-muted-foreground file:text-primary file:font-semibold"
+            className="text-[#13285A]/85 file:text-[#FF5A12] file:font-semibold file:mr-3"
         />
         {file ? (
-            <p className="text-sm text-muted-foreground">New file: {file.name}</p>
+            <p className="text-sm text-[#13285A]/80 font-medium">New file: {file.name}</p>
         ) : currentFileUrl ? (
-            <a href={currentFileUrl} target="_blank" rel="noopener noreferrer" className="text-sm text-primary underline">View current document</a>
+            <a href={currentFileUrl} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-[#FF5A12] underline">View current document</a>
         ) : null}
     </div>
 );

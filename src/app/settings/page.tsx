@@ -194,7 +194,7 @@ export default function SettingsPage() {
                                 </div>
                                 <div className="grid sm:grid-cols-3 items-center gap-4">
                                     <Label htmlFor="email">Email Address</Label>
-                                    <Input id="email" value={user?.email || ""} disabled className="sm:col-span-2 bg-secondary" />
+                                    <Input id="email" value={user?.email || ""} disabled className="sm:col-span-2 disabled:opacity-100" />
                                 </div>
                                 <div className="flex justify-end">
                                     <Button onClick={handleNameUpdate} disabled={isSavingName}>

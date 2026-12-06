@@ -135,12 +135,12 @@ export default function InsurancePage() {
             </Dialog>
         </div>
 
-        <div className="border rounded-lg p-12 text-center bg-card dark:bg-card">
+        <div className="surface-light border border-[#13285A]/20 rounded-lg p-12 text-center bg-card text-card-foreground shadow-sm">
             <div className="flex justify-center mb-4">
-                <ShieldCheck className="h-12 w-12 text-muted-foreground" />
+                <ShieldCheck className="h-12 w-12 text-[#13285A]/60" />
             </div>
-            <h2 className="text-xl font-semibold mb-2">Insurance Dashboard Coming Soon</h2>
-            <p className="text-muted-foreground">This section will contain tools for managing insurance partners and policies. Use the button above to add new partners.</p>
+            <h2 className="text-xl font-bold text-[#13285A] mb-2">Insurance Dashboard Coming Soon</h2>
+            <p className="text-[#13285A]/80 font-medium">This section will contain tools for managing insurance partners and policies. Use the button above to add new partners.</p>
         </div>
     </div>
   );

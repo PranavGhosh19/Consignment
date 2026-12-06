@@ -107,9 +107,9 @@ export default function UserManagementPage() {
   const renderUserTable = (userData: User[]) => {
     if (userData.length === 0) {
       return (
-        <div className="border rounded-lg p-12 text-center bg-card dark:bg-card">
-          <h2 className="text-xl font-semibold mb-2">No users found</h2>
-          <p className="text-muted-foreground">Try adjusting your search or filter.</p>
+        <div className="surface-light border border-[#13285A]/20 rounded-lg p-12 text-center bg-card text-card-foreground shadow-sm">
+          <h2 className="text-xl font-bold text-[#13285A] mb-2">No users found</h2>
+          <p className="text-[#13285A]/80 font-medium">Try adjusting your search or filter.</p>
         </div>
       );
     }
@@ -174,7 +174,7 @@ export default function UserManagementPage() {
       <Tabs value={currentTab} onValueChange={setCurrentTab} className="w-full">
         <div className="flex flex-col sm:flex-row gap-4 mb-6 sm:justify-between">
             <div className="relative w-full sm:max-w-sm">
-                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-[#13285A]/60 pointer-events-none" />
                 <Input 
                     placeholder="Search by name or email..."
                     value={searchTerm}

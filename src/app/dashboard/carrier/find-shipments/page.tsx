@@ -185,9 +185,9 @@ export default function FindShipmentsPage() {
   const renderTable = (data: DocumentData[]) => {
     if (data.length === 0) {
         return (
-             <div className="border rounded-lg p-12 text-center bg-card dark:bg-card mt-8">
-                <h2 className="text-xl font-semibold mb-2">No shipments found</h2>
-                <p className="text-muted-foreground">There are no scheduled shipments available at the moment.</p>
+             <div className="surface-light border border-[#13285A]/20 rounded-lg p-12 text-center bg-card text-card-foreground mt-8 shadow-sm">
+                <h2 className="text-xl font-bold text-[#13285A] mb-2">No shipments found</h2>
+                <p className="text-[#13285A]/80 font-medium">There are no scheduled shipments available at the moment.</p>
             </div>
         )
     }
@@ -253,10 +253,10 @@ export default function FindShipmentsPage() {
             <div className="flex justify-between items-center mb-8">
                 <h1 className="text-2xl sm:text-3xl font-bold font-headline">Find Shipments</h1>
             </div>
-             <Card className="bg-yellow-50 dark:bg-card border-yellow-400 dark:border-yellow-600">
+             <Card className="bg-amber-50 dark:bg-amber-50 border-amber-500 text-amber-950">
                 <CardHeader>
-                    <CardTitle className="flex items-center gap-3"><ShieldAlert className="text-yellow-600"/>Verification Required</CardTitle>
-                    <CardDescription className="dark:text-yellow-500">
+                    <CardTitle className="flex items-center gap-3 text-amber-950"><ShieldAlert className="text-amber-700"/>Verification Required</CardTitle>
+                    <CardDescription className="text-amber-900 font-medium">
                         Your account must be verified and approved by our team before you can view and bid on shipments. Please check your dashboard for your verification status.
                     </CardDescription>
                 </CardHeader>
@@ -311,7 +311,7 @@ export default function FindShipmentsPage() {
                         <div className="grid gap-2">
                             <Label htmlFor="bid-amount">Your Bid Amount (USD)</Label>
                             <div className="flex items-center">
-                                <span className="bg-muted text-muted-foreground px-3 py-2 border border-r-0 rounded-l-md">$</span>
+                                <span className="h-10 flex items-center bg-[#EAE4D9] text-[#13285A] font-bold px-3 border border-r-0 border-[#13285A]/25 rounded-l-md">$</span>
                                 <Input
                                 id="bid-amount"
                                 type="number"

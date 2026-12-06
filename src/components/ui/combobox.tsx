@@ -38,15 +38,20 @@ export function Combobox({ options, value, onChange, placeholder, searchPlacehol
           variant="outline"
           role="combobox"
           aria-expanded={open}
-          className="w-full justify-between"
+          className={cn(
+            "w-full justify-between border-[#13285A]/25 bg-white font-medium text-[#13285A] shadow-sm hover:bg-[#FAF7F2] hover:text-[#13285A] hover:border-[#13285A]/40 focus-visible:ring-[#FF5A12]",
+            !value && "text-[#13285A]/55 hover:text-[#13285A]/75"
+          )}
         >
-          {value
-            ? options.find((option) => option.value === value)?.label
-            : placeholder}
-          <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
+          <span className="truncate">
+            {value
+              ? options.find((option) => option.value === value)?.label
+              : placeholder}
+          </span>
+          <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 text-[#13285A]/65" />
         </Button>
       </PopoverTrigger>
-      <PopoverContent className="w-[--radix-popover-trigger-width] p-0">
+      <PopoverContent className="w-[--radix-popover-trigger-width] p-0 bg-white text-[#13285A] border-[#13285A]/20 shadow-xl">
         <Command>
           <CommandInput placeholder={searchPlaceholder} />
           <CommandEmpty>{noResultsMessage}</CommandEmpty>

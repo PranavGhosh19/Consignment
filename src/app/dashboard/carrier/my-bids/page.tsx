@@ -164,9 +164,9 @@ export default function MyBidsPage() {
       <p className="text-muted-foreground mb-8">Track the status of all your bids in one place.</p>
         
       {!loading && bidsWithShipments.length === 0 && (
-         <div className="border rounded-lg p-12 text-center bg-card dark:bg-card mt-8">
-            <h2 className="text-xl font-semibold mb-2">You haven't placed any bids yet</h2>
-            <p className="text-muted-foreground">Find shipments to bid on to get started.</p>
+         <div className="surface-light border border-[#13285A]/20 rounded-lg p-12 text-center bg-card text-card-foreground mt-8 shadow-sm">
+            <h2 className="text-xl font-bold text-[#13285A] mb-2">You haven&apos;t placed any bids yet</h2>
+            <p className="text-[#13285A]/80 font-medium">Find shipments to bid on to get started.</p>
             <Button onClick={() => router.push('/dashboard/carrier/find-shipments')} className="mt-4">
                 Find Shipments
             </Button>

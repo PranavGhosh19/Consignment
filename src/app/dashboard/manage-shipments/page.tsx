@@ -174,19 +174,21 @@ export default function ManageShipmentsPage() {
 
        <Collapsible open={showFilters} className="mb-8">
         <CollapsibleContent>
-            <div className="p-4 border rounded-lg bg-card grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 items-end">
+            <div className="surface-light p-4 border border-[#13285A]/20 rounded-lg bg-card text-card-foreground grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 items-end">
                 <div className="relative xl:col-span-1">
-                    <label className="text-sm font-medium text-muted-foreground">Search Product/Exporter</label>
-                    <Search className="absolute left-3 top-1/2 mt-2 h-4 w-4 text-muted-foreground" />
-                    <Input 
-                        placeholder="Search..."
-                        value={searchTerm}
-                        onChange={(e) => setSearchTerm(e.target.value)}
-                        className="pl-10"
-                    />
+                    <label className="text-sm font-semibold text-[#13285A] block mb-1.5">Search Product/Exporter</label>
+                    <div className="relative">
+                        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-[#13285A]/60 pointer-events-none" />
+                        <Input 
+                            placeholder="Search..."
+                            value={searchTerm}
+                            onChange={(e) => setSearchTerm(e.target.value)}
+                            className="pl-10"
+                        />
+                    </div>
                 </div>
                 <div className="xl:col-span-1">
-                    <label className="text-sm font-medium text-muted-foreground">Status</label>
+                    <label className="text-sm font-semibold text-[#13285A] block mb-1.5">Status</label>
                     <Select value={statusFilter} onValueChange={setStatusFilter}>
                         <SelectTrigger>
                             <SelectValue placeholder="Filter by status" />
@@ -201,21 +203,21 @@ export default function ManageShipmentsPage() {
                     </Select>
                 </div>
                 <div className="xl:col-span-1">
-                    <label className="text-sm font-medium text-muted-foreground">Creation Date</label>
+                    <label className="text-sm font-semibold text-[#13285A] block mb-1.5">Creation Date</label>
                     <Popover>
                         <PopoverTrigger asChild>
                             <Button
                             variant={"outline"}
                             className={cn(
-                                "w-full justify-start text-left font-normal",
-                                !dateFilter && "text-muted-foreground"
+                                "w-full justify-start text-left font-medium border-[#13285A]/25 bg-white text-[#13285A] hover:bg-[#FAF7F2] hover:text-[#13285A] hover:border-[#13285A]/40",
+                                !dateFilter && "text-[#13285A]/55"
                             )}
                             >
-                            <CalendarIcon className="mr-2 h-4 w-4" />
+                            <CalendarIcon className="mr-2 h-4 w-4 text-[#13285A]/70" />
                             {dateFilter ? format(dateFilter, "PPP") : <span>Pick a date</span>}
                             </Button>
                         </PopoverTrigger>
-                        <PopoverContent className="w-auto p-0">
+                        <PopoverContent className="w-auto p-0 bg-white">
                             <Calendar
                                 mode="single"
                                 selected={dateFilter}
@@ -226,21 +228,21 @@ export default function ManageShipmentsPage() {
                     </Popover>
                 </div>
                 <div className="xl:col-span-1">
-                    <label className="text-sm font-medium text-muted-foreground">On Live Date</label>
+                    <label className="text-sm font-semibold text-[#13285A] block mb-1.5">On Live Date</label>
                     <Popover>
                         <PopoverTrigger asChild>
                             <Button
                             variant={"outline"}
                             className={cn(
-                                "w-full justify-start text-left font-normal",
-                                !goLiveDateFilter && "text-muted-foreground"
+                                "w-full justify-start text-left font-medium border-[#13285A]/25 bg-white text-[#13285A] hover:bg-[#FAF7F2] hover:text-[#13285A] hover:border-[#13285A]/40",
+                                !goLiveDateFilter && "text-[#13285A]/55"
                             )}
                             >
-                            <CalendarIcon className="mr-2 h-4 w-4" />
+                            <CalendarIcon className="mr-2 h-4 w-4 text-[#13285A]/70" />
                             {goLiveDateFilter ? format(goLiveDateFilter, "PPP") : <span>Pick a date</span>}
                             </Button>
                         </PopoverTrigger>
-                        <PopoverContent className="w-auto p-0">
+                        <PopoverContent className="w-auto p-0 bg-white">
                             <Calendar
                                 mode="single"
                                 selected={goLiveDateFilter}
@@ -251,7 +253,7 @@ export default function ManageShipmentsPage() {
                     </Popover>
                 </div>
                 <div className="xl:col-span-1">
-                    <Button variant="ghost" onClick={clearFilters} className="w-full">
+                    <Button variant="ghost" onClick={clearFilters} className="w-full text-[#13285A] hover:bg-[#13285A]/10 hover:text-[#13285A]">
                         <X className="mr-2 h-4 w-4" /> Clear Filters
                     </Button>
                 </div>
@@ -291,9 +293,9 @@ export default function ManageShipmentsPage() {
           </Table>
         </div>
       ) : (
-        <div className="border rounded-lg p-12 text-center bg-card dark:bg-card">
-          <h2 className="text-xl font-semibold mb-2">No shipments found</h2>
-          <p className="text-muted-foreground">There are currently no shipments on the platform matching your filters.</p>
+        <div className="surface-light border border-[#13285A]/20 rounded-lg p-12 text-center bg-card text-card-foreground shadow-sm">
+          <h2 className="text-xl font-bold text-[#13285A] mb-2">No shipments found</h2>
+          <p className="text-[#13285A]/80 font-medium">There are currently no shipments on the platform matching your filters.</p>
         </div>
       )}
     </div>

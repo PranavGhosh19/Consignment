@@ -608,10 +608,10 @@ function MyShipmentsPage() {
     const status = userData?.verificationStatus;
     if (status === 'pending') {
         return (
-            <Card className="bg-yellow-50 dark:bg-card border-yellow-400 dark:border-yellow-600">
+            <Card className="bg-amber-50 dark:bg-amber-50 border-amber-500 text-amber-950">
                 <CardHeader>
-                    <CardTitle className="flex items-center gap-3"><ShieldAlert className="text-yellow-600"/>Verification Pending</CardTitle>
-                    <CardDescription className="dark:text-yellow-500">
+                    <CardTitle className="flex items-center gap-3 text-amber-950"><ShieldAlert className="text-amber-700"/>Verification Pending</CardTitle>
+                    <CardDescription className="text-amber-900 font-medium">
                         Your business details are currently under review. You will be notified once the verification is complete. You can create and save draft shipments, but you cannot schedule them to go live yet.
                     </CardDescription>
                 </CardHeader>
@@ -620,10 +620,10 @@ function MyShipmentsPage() {
     }
     if (status === 'rejected') {
          return (
-            <Card className="bg-red-50 dark:bg-card border-red-400 dark:border-red-600">
+            <Card className="bg-red-50 dark:bg-red-50 border-red-500 text-red-950">
                 <CardHeader>
-                    <CardTitle className="flex items-center gap-3"><ShieldAlert className="text-red-600"/>Verification Denied</CardTitle>
-                    <CardDescription className="dark:text-red-500">
+                    <CardTitle className="flex items-center gap-3 text-red-950"><ShieldAlert className="text-red-700"/>Verification Denied</CardTitle>
+                    <CardDescription className="text-red-900 font-medium">
                        Your verification request was not approved. Please review your details in Settings and contact support if you believe this is an error.
                     </CardDescription>
                 </CardHeader>
@@ -770,7 +770,7 @@ function MyShipmentsPage() {
                       <Label htmlFor="weight">Total Weight</Label>
                       <div className="flex items-center">
                           <Input id="weight" type="number" placeholder="e.g., 1200" value={weight} onChange={e => setWeight(e.target.value)} disabled={isSubmitting} className="rounded-r-none" />
-                          <span className="bg-muted text-muted-foreground px-3 py-2 border border-l-0 rounded-r-md">kg</span>
+                          <span className="h-10 flex items-center bg-[#EAE4D9] text-[#13285A] font-semibold text-sm px-3 border border-l-0 border-[#13285A]/25 rounded-r-md">kg</span>
                       </div>
                     </div>
                     {showDimensions && (
@@ -1070,9 +1070,9 @@ function MyShipmentsPage() {
         </div>
       ) : (
         isApproved && (
-          <div className="border rounded-lg p-12 text-center bg-card dark:bg-card">
-            <h2 className="text-xl font-semibold mb-2">No shipment requests yet</h2>
-            <p className="text-muted-foreground">Click "New Shipment Request" to get started.</p>
+          <div className="surface-light border border-[#13285A]/20 rounded-lg p-12 text-center bg-card text-card-foreground shadow-sm">
+            <h2 className="text-xl font-bold text-[#13285A] mb-2">No shipment requests yet</h2>
+            <p className="text-[#13285A]/80 font-medium">Click &quot;New Shipment Request&quot; to get started.</p>
           </div>
         )
       )}

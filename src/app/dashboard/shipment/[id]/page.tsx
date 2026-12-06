@@ -571,18 +571,18 @@ export default function ShipmentDetailPage() {
                                             const isAwarded = shipment.winningBidId === bid.id;
 
                                             return (
-                                                <TableRow key={bid.id} className={isAwarded ? "bg-green-100 dark:bg-green-900" : (isLowest && shipment.status !== 'awarded' ? "bg-green-50/40 dark:bg-green-950/20" : "")}>
+                                                <TableRow key={bid.id} className={isAwarded ? "bg-emerald-100 dark:bg-emerald-100 text-[#13285A]" : (isLowest && shipment.status !== 'awarded' ? "bg-emerald-50 dark:bg-emerald-50 text-[#13285A]" : "")}>
                                                     <TableCell className="font-medium">
                                                         <div className="flex items-center gap-2">
                                                             {bid.carrierName}
                                                             {isLowest && shipment.status !== 'awarded' && (
-                                                                <Badge variant="outline" className="border-green-600 text-green-700 dark:text-green-400 text-xs py-0">
+                                                                <Badge variant="outline" className="border-emerald-700 text-emerald-800 bg-emerald-100 text-xs py-0">
                                                                     Lowest (L1)
                                                                 </Badge>
                                                             )}
                                                         </div>
                                                     </TableCell>
-                                                    <TableCell className={cn(isLowest && shipment.status !== 'awarded' && "font-semibold text-green-700 dark:text-green-400")}>
+                                                    <TableCell className={cn(isLowest && shipment.status !== 'awarded' && "font-bold text-emerald-800")}>
                                                         ${bid.bidAmount.toLocaleString()}
                                                     </TableCell>
                                                     <TableCell className="hidden sm:table-cell">{bid.createdAt ? format(bid.createdAt.toDate(), "PPpp") : 'N/A'}</TableCell>
@@ -648,14 +648,14 @@ export default function ShipmentDetailPage() {
                         </CardHeader>
                         <CardContent>
                             {isOwner && shipment.status === 'awarded' ? (
-                                <div className="flex flex-col items-center justify-center p-4 bg-green-500/10 dark:bg-green-500/20 text-green-700 dark:text-green-300 rounded-lg">
+                                <div className="flex flex-col items-center justify-center p-4 bg-emerald-100 border border-emerald-300 text-emerald-900 rounded-lg">
                                     <div className="flex items-center gap-2">
                                         <Award className="h-6 w-6" />
                                         <p className="text-lg font-semibold">{statusInfo.text}</p>
                                     </div>
                                 </div>
                             ) : (
-                                <p className="text-2xl font-bold font-headline text-accent-foreground capitalize">{statusInfo.text}</p>
+                                <p className="text-2xl font-bold font-headline text-[#13285A] capitalize">{statusInfo.text}</p>
                             )}
 
                             {(shipment.status === 'live' || (shipment.status === 'scheduled' && shipment.goLiveAt && shipment.goLiveAt.toDate().getTime() <= Date.now())) && (shipment.biddingCloseAt || shipment.goLiveAt) && (
@@ -808,7 +808,7 @@ export default function ShipmentDetailPage() {
                                         </DialogHeader>
                                         <div className="py-4 space-y-4">
                                             <div className="relative">
-                                                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+                                                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-[#13285A]/60 pointer-events-none" />
                                                 <Input 
                                                     placeholder="Search by name..."
                                                     value={carrierSearchTerm}
@@ -826,7 +826,7 @@ export default function ShipmentDetailPage() {
                                                 ) : (
                                                     <div className="space-y-1">
                                                         {filteredCarriers.map(carrier => (
-                                                            <div key={carrier.id} className="flex items-center space-x-3 p-2 rounded-lg hover:bg-secondary">
+                                                            <div key={carrier.id} className="flex items-center space-x-3 p-2 rounded-lg hover:bg-[#ECE6DC] hover:text-[#13285A] transition-colors">
                                                                 <Checkbox 
                                                                     id={`carrier-${carrier.id}`}
                                                                     onCheckedChange={() => handleCarrierSelection(carrier.id)}

@@ -59,9 +59,9 @@ export default function SupportPage() {
                         <h2 className="text-2xl font-bold mb-6 font-headline text-[#ECE6DC]">Frequently Asked Questions</h2>
                         <Accordion type="single" collapsible className="w-full space-y-3">
                             {faqs.map((faq, index) => (
-                                <AccordionItem 
-                                    value={`item-${index}`} 
-                                    key={index} 
+                                <AccordionItem
+                                    value={`item-${index}`}
+                                    key={index}
                                     className="border-2 border-[#ECE6DC] rounded-xl px-5 py-1 bg-[#ECE6DC] text-[#13285A] shadow-md"
                                 >
                                     <AccordionTrigger className="text-left font-bold text-base sm:text-lg text-[#13285A] hover:text-[#FF5A12] transition-colors hover:no-underline">
@@ -97,11 +97,11 @@ export default function SupportPage() {
                                     </Link>
                                 </Button>
                                 <Button asChild className="w-full h-11 text-xs font-bold bg-[#25D366] hover:bg-[#1EBE5D] text-white rounded-xl shadow-md cursor-pointer border-none">
-                                    <Link 
-                                      href="https://wa.me/918089720725?text=Hi%20Mr.%20Lijo,%20I%20need%20export%20advisory%20support%20on%20ShipCargo." 
-                                      target="_blank" 
-                                      rel="noopener noreferrer"
-                                      className="flex items-center justify-center gap-2"
+                                    <Link
+                                        href="https://wa.me/918089720725?text=Hi%20Mr.%20Lijo,%20I%20need%20export%20advisory%20support%20on%20ShipCargo."
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="flex items-center justify-center gap-2"
                                     >
                                         <MessageCircle className="w-4 h-4" />
                                         <span>WhatsApp Mr. Lijo</span>
@@ -117,18 +117,18 @@ export default function SupportPage() {
                                 <CardDescription className="text-[#13285A]/75 text-xs font-medium">Platform operations &amp; document room help.</CardDescription>
                             </CardHeader>
                             <CardContent className="space-y-3">
-                               <Button asChild className="w-full h-10 text-xs font-bold bg-[#13285A] hover:bg-[#1C3A7E] text-white rounded-xl cursor-pointer border-none">
+                                <Button asChild className="w-full h-10 text-xs font-bold bg-[#13285A] hover:bg-[#1C3A7E] text-white rounded-xl cursor-pointer border-none">
                                     <Link href="mailto:support@shipcargo.in" className="flex items-center justify-center gap-2">
                                         <Mail className="h-3.5 w-3.5" />
                                         <span>Email Support Desk</span>
                                     </Link>
-                               </Button>
-                               <Button asChild variant="outline" className="w-full h-10 text-xs font-bold border-2 border-[#13285A]/30 text-[#13285A] hover:bg-[#13285A] hover:text-white rounded-xl cursor-pointer">
+                                </Button>
+                                <Button asChild variant="outline" className="w-full h-10 text-xs font-bold border-2 border-[#13285A]/30 bg-white text-[#13285A] hover:bg-[#13285A] hover:text-white hover:border-[#13285A] rounded-xl cursor-pointer">
                                     <Link href="/contact" className="flex items-center justify-center gap-2">
                                         <span>Visit Full Contact Page</span>
                                         <ArrowRight className="h-3.5 w-3.5" />
                                     </Link>
-                               </Button>
+                                </Button>
                             </CardContent>
                         </Card>
                     </div>

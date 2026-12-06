@@ -214,12 +214,12 @@ const AnalyticsContent = ({ view }: { view: AnalyticsView }) => {
                     </Table>
                 </div>
             ) : (
-                <div className="border rounded-lg p-12 text-center bg-card dark:bg-card">
+                <div className="surface-light border border-[#13285A]/20 rounded-lg p-12 text-center bg-card text-card-foreground shadow-sm">
                     <div className="flex justify-center mb-4">
-                        <Building className="h-12 w-12 text-muted-foreground" />
+                        <Building className="h-12 w-12 text-[#13285A]/60" />
                     </div>
-                    <h2 className="text-xl font-semibold mb-2">No {type}s Found</h2>
-                    <p className="text-muted-foreground">There are currently no {type}s registered on the platform.</p>
+                    <h2 className="text-xl font-bold text-[#13285A] mb-2">No {type}s Found</h2>
+                    <p className="text-[#13285A]/80 font-medium">There are currently no {type}s registered on the platform.</p>
                 </div>
             )}
         </>
@@ -230,12 +230,12 @@ const AnalyticsContent = ({ view }: { view: AnalyticsView }) => {
             title: "Shipment Analytics",
             description: "Insights into shipment volumes, statuses, and routes.",
             content: (
-                <div className="border rounded-lg p-12 text-center bg-card dark:bg-card">
+                <div className="surface-light border border-[#13285A]/20 rounded-lg p-12 text-center bg-card text-card-foreground shadow-sm">
                     <div className="flex justify-center mb-4">
-                        <BarChart className="h-12 w-12 text-muted-foreground" />
+                        <BarChart className="h-12 w-12 text-[#13285A]/60" />
                     </div>
-                    <h2 className="text-xl font-semibold mb-2">Detailed Analytics Coming Soon</h2>
-                    <p className="text-muted-foreground">We're working on bringing you powerful insights. Stay tuned!</p>
+                    <h2 className="text-xl font-bold text-[#13285A] mb-2">Detailed Analytics Coming Soon</h2>
+                    <p className="text-[#13285A]/80 font-medium">We&apos;re working on bringing you powerful insights. Stay tuned!</p>
                 </div>
             )
         },

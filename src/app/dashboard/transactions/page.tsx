@@ -235,7 +235,7 @@ export default function TransactionsPage() {
                 variant={"outline"}
                 className={cn(
                   "w-full sm:w-[280px] justify-start text-left font-normal",
-                  !dateFilter && "text-muted-foreground"
+                  !dateFilter && "text-[#ECE6DC]/80"
                 )}
               >
                 <CalendarIcon className="mr-2 h-4 w-4" />
@@ -326,12 +326,12 @@ export default function TransactionsPage() {
           </Table>
         </div>
       ) : (
-        <div className="border rounded-lg p-12 text-center bg-card">
-          <CreditCard className="h-12 w-12 mx-auto mb-4 text-muted-foreground" />
-          <h2 className="text-xl font-semibold mb-2">
+        <div className="surface-light border border-[#13285A]/20 rounded-lg p-12 text-center bg-card text-card-foreground shadow-sm">
+          <CreditCard className="h-12 w-12 mx-auto mb-4 text-[#13285A]/60" />
+          <h2 className="text-xl font-bold text-[#13285A] mb-2">
             No Transactions Found
           </h2>
-          <p className="text-muted-foreground">
+          <p className="text-[#13285A]/80 font-medium">
             {dateFilter
               ? "No transactions found for the selected date."
               : "Your payment history will appear here."}

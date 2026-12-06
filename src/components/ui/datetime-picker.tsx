@@ -69,16 +69,16 @@ export function DateTimePicker({ date, setDate, disabled, disabledDates }: DateT
         <Button
           variant={"outline"}
           className={cn(
-            "w-full justify-start text-left font-normal",
-            !date && "text-muted-foreground"
+            "w-full justify-start text-left font-medium border-[#13285A]/25 bg-white text-[#13285A] shadow-sm hover:bg-[#FAF7F2] hover:text-[#13285A] hover:border-[#13285A]/40 focus-visible:ring-[#FF5A12] disabled:opacity-100 disabled:bg-[#EAE4D9] disabled:text-[#13285A]/55 disabled:border-[#13285A]/15",
+            !date && "text-[#13285A]/55 hover:text-[#13285A]/75"
           )}
           disabled={disabled}
         >
-          <CalendarIcon className="mr-2 h-4 w-4" />
+          <CalendarIcon className="mr-2 h-4 w-4 text-[#13285A]/70 shrink-0" />
           {date ? format(date, "PPP p") : <span>Pick a date and time</span>}
         </Button>
       </PopoverTrigger>
-      <PopoverContent className="w-auto p-0">
+      <PopoverContent className="w-auto p-0 bg-white text-[#13285A] border-[#13285A]/20 shadow-xl">
         <Calendar
           mode="single"
           selected={date}
@@ -86,7 +86,7 @@ export function DateTimePicker({ date, setDate, disabled, disabledDates }: DateT
           disabled={disabledDates}
           initialFocus
         />
-        <div className="p-4 border-t border-border">
+        <div className="p-4 border-t border-[#13285A]/15">
             <div className="flex items-center gap-2 mb-4">
                 <Clock className="h-5 w-5" />
                 <p className="font-semibold">Set Time</p>

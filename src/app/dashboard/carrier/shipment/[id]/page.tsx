@@ -333,13 +333,13 @@ export default function CarrierShipmentDetailPage() {
                             <div className="flex justify-between items-center">
                                 <Label htmlFor="bid-amount">Your Bid Amount (USD)</Label>
                                 {userLowestBid !== null && (
-                                    <span className="text-xs font-semibold text-amber-600 dark:text-amber-400">
+                                    <span className="text-xs font-bold text-amber-800">
                                         Must be &lt; ${userLowestBid.toLocaleString()}
                                     </span>
                                 )}
                             </div>
                             <div className="flex items-center">
-                                <span className="bg-muted text-muted-foreground px-3 py-2 border border-r-0 rounded-l-md">$</span>
+                                <span className="h-10 flex items-center bg-[#EAE4D9] text-[#13285A] font-bold px-3 border border-r-0 border-[#13285A]/25 rounded-l-md">$</span>
                                 <Input
                                 id="bid-amount"
                                 type="number"

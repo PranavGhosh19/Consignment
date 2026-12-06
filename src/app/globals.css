@@ -18,13 +18,13 @@
     --secondary: 37.5 25% 82%;
     --secondary-foreground: 222.3 65.1% 21.4%;
     --muted: 222.3 45% 28%;
-    --muted-foreground: 37.5 20% 75%;
+    --muted-foreground: 224 35% 78%;
     --accent: 18.2 100% 53.5%;
     --accent-foreground: 0 0% 100%;
-    --destructive: 0 84.2% 60.2%;
+    --destructive: 0 84.2% 54%;
     --destructive-foreground: 0 0% 100%;
-    --border: 37.5 20% 78%;
-    --input: 37.5 29.6% 89.4%;
+    --border: 222 35% 38%;
+    --input: 222 30% 72%;
     --ring: 18.2 100% 53.5%;
     --radius: 0.75rem;
   }
@@ -41,14 +41,25 @@
     --secondary: 37.5 25% 82%;
     --secondary-foreground: 222.3 65.1% 21.4%;
     --muted: 222.3 45% 28%;
-    --muted-foreground: 37.5 20% 75%;
+    --muted-foreground: 224 35% 78%;
     --accent: 18.2 100% 53.5%;
     --accent-foreground: 0 0% 100%;
-    --destructive: 0 84.2% 60.2%;
+    --destructive: 0 84.2% 54%;
     --destructive-foreground: 0 0% 100%;
-    --border: 37.5 20% 78%;
-    --input: 37.5 29.6% 89.4%;
+    --border: 222 35% 38%;
+    --input: 222 30% 72%;
     --ring: 18.2 100% 53.5%;
+  }
+}
+
+@layer components {
+  /* Light surface token scope for Pearl Shell / White cards, popovers, and tables */
+  .surface-light {
+    --foreground: 222.3 65.1% 21.4%;
+    --muted: 37.5 22% 80%;
+    --muted-foreground: 222 40% 34%;
+    --border: 222 30% 76%;
+    --input: 222 30% 72%;
   }
 }
 

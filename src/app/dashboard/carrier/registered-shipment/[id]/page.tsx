@@ -226,7 +226,7 @@ export default function RegisteredShipmentDetailPage() {
               </CardHeader>
               <CardContent className="space-y-4">
                 {shipment.status === 'awarded' && isWinningCarrier ? (
-                     <div className="flex flex-col items-center justify-center p-4 bg-green-500/10 dark:bg-green-500/20 text-green-700 dark:text-green-300 rounded-lg">
+                     <div className="flex flex-col items-center justify-center p-4 bg-emerald-100 border border-emerald-300 text-emerald-900 rounded-lg">
                         <div className="flex items-center gap-2">
                             <Award className="h-6 w-6" />
                             <p className="text-lg font-semibold">{statusInfo.text}</p>

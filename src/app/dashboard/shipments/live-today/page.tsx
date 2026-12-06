@@ -128,9 +128,9 @@ export default function LiveTodayPage() {
           </Table>
         </div>
       ) : (
-        <div className="border rounded-lg p-12 text-center bg-card dark:bg-card">
-          <h2 className="text-xl font-semibold mb-2">No Shipments Live Today</h2>
-          <p className="text-muted-foreground">There are no shipments scheduled to go live for bidding today.</p>
+        <div className="surface-light border border-[#13285A]/20 rounded-lg p-12 text-center bg-card text-card-foreground shadow-sm">
+          <h2 className="text-xl font-bold text-[#13285A] mb-2">No Shipments Live Today</h2>
+          <p className="text-[#13285A]/80 font-medium">There are no shipments scheduled to go live for bidding today.</p>
         </div>
       )}
     </div>

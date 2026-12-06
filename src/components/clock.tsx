@@ -35,7 +35,7 @@ export function Clock() {
   };
 
   return (
-    <div className="text-sm text-muted-foreground font-mono">
+    <div className="text-sm text-[#13285A]/80 font-mono font-medium">
       {formatDateTime(time)}
     </div>
   );

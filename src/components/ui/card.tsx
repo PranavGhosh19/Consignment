@@ -5,16 +5,23 @@ import { cn } from "@/lib/utils"
 const Card = React.forwardRef<
   HTMLDivElement,
   React.HTMLAttributes<HTMLDivElement>
->(({ className, ...props }, ref) => (
-  <div
-    ref={ref}
-    className={cn(
-      "rounded-lg border bg-card text-card-foreground shadow-sm",
-      className
-    )}
-    {...props}
-  />
-))
+>(({ className, ...props }, ref) => {
+  const isDarkSurface =
+    typeof className === "string" &&
+    /\b(bg-gray-8|bg-gray-9|bg-slate-9|bg-zinc-9|bg-\[#0|bg-\[#1|bg-sapphire)/.test(className);
+
+  return (
+    <div
+      ref={ref}
+      className={cn(
+        !isDarkSurface && "surface-light",
+        "rounded-lg border bg-card text-card-foreground shadow-sm",
+        className
+      )}
+      {...props}
+    />
+  );
+})
 Card.displayName = "Card"
 
 const CardHeader = React.forwardRef<

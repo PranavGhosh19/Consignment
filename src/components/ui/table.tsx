@@ -9,7 +9,7 @@ const Table = React.forwardRef<
   <div className="relative w-full overflow-auto">
     <table
       ref={ref}
-      className={cn("w-full caption-bottom text-sm", className)}
+      className={cn("surface-light w-full caption-bottom text-sm text-[#13285A]", className)}
       {...props}
     />
   </div>
@@ -20,7 +20,7 @@ const TableHeader = React.forwardRef<
   HTMLTableSectionElement,
   React.HTMLAttributes<HTMLTableSectionElement>
 >(({ className, ...props }, ref) => (
-  <thead ref={ref} className={cn("[&_tr]:border-b", className)} {...props} />
+  <thead ref={ref} className={cn("[&_tr]:border-b [&_tr]:border-[#13285A]/15", className)} {...props} />
 ))
 TableHeader.displayName = "TableHeader"
 
@@ -58,7 +58,7 @@ const TableRow = React.forwardRef<
   <tr
     ref={ref}
     className={cn(
-      "border-b transition-colors bg-card hover:bg-secondary/50 dark:bg-card dark:hover:bg-secondary/20 data-[state=selected]:bg-muted",
+      "border-b border-[#13285A]/10 transition-colors bg-[#ECE6DC] text-[#13285A] hover:bg-[#E2DBD0] dark:bg-[#ECE6DC] dark:hover:bg-[#E2DBD0] data-[state=selected]:bg-[#DDD3C2]",
       className
     )}
     {...props}
@@ -73,7 +73,7 @@ const TableHead = React.forwardRef<
   <th
     ref={ref}
     className={cn(
-      "h-12 px-4 text-left align-middle font-medium text-muted-foreground bg-secondary/50 dark:bg-secondary [&:has([role=checkbox])]:pr-0",
+      "h-12 px-4 text-left align-middle font-bold text-[#13285A] bg-[#DFD7C8] dark:bg-[#DFD7C8] [&:has([role=checkbox])]:pr-0",
       className
     )}
     {...props}
@@ -99,7 +99,7 @@ const TableCaption = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <caption
     ref={ref}
-    className={cn("mt-4 text-sm text-muted-foreground", className)}
+    className={cn("mt-4 text-sm text-[#13285A]/75", className)}
     {...props}
   />
 ))
